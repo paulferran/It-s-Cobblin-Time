@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+   "pattern": [
+    " B ",
+    "DED",
+    " B "
+  ],
+  "key": {
+    "B": { "item": "minecraft:glow_berries" },
+    "E": { "item": "minecraft:honey_bottle" },
+    "D": { "item": "minecraft:sugar" }
+    },
+    "result": {
+        "id": "cobblemon:exp_candy_xs",
+        "count": 1
+    }
+}

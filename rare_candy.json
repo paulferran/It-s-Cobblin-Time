@@ -1,3 +1,16 @@
 {
-
+    "type": "minecraft:crafting_shaped",
+   "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "A": { "item": "minecraft:sugar" },
+    "B": { "item": "minecraft:experience_bottle" }
+    },
+    "result": {
+        "id": "cobblemon:rare_candy",
+        "count": 1
+    }
 }
